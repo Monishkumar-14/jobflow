@@ -1,0 +1,164 @@
+{
+  "timestamp": "2026-12-21T12:58:35.148875+00:00",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "cpu_count": 8,
+    "database": "SQLite (temp file, WAL mode, busy_timeout=15000ms)",
+    "queue": "in-process queue.Queue (no Redis/Docker installed locally)",
+    "step_delay_seconds": 0.015,
+    "iterations_per_job": 2000
+  },
+  "benchmarks": [
+    {
+      "jobs": 100,
+      "workers": 1,
+      "completed": 100,
+      "wall_seconds": 9.831,
+      "throughput_jobs_per_sec": 10.17,
+      "scheduling_delay_avg_ms": 6285.49,
+      "scheduling_delay_p95_ms": 9350.61,
+      "exec_latency_avg_ms": 58.92,
+      "exec_latency_p95_ms": 119.73,
+      "worker_utilization_pct": 99.72,
+      "worker_distribution": {
+        "bench-w-1": 100
+      }
+    },
+    {
+      "jobs": 100,
+      "workers": 2,
+      "completed": 100,
+      "wall_seconds": 7.899,
+      "throughput_jobs_per_sec": 12.66,
+      "scheduling_delay_avg_ms": 3958.13,
+      "scheduling_delay_p95_ms": 7567.81,
+      "exec_latency_avg_ms": 124.22,
+      "exec_latency_p95_ms": 259.33,
+      "worker_utilization_pct": 99.69,
+      "worker_distribution": {
+        "bench-w-1": 50,
+        "bench-w-2": 50
+      }
+    },
+    {
+      "jobs": 100,
+      "workers": 3,
+      "completed": 100,
+      "wall_seconds": 5.382,
+      "throughput_jobs_per_sec": 18.58,
+      "scheduling_delay_avg_ms": 3093.63,
+      "scheduling_delay_p95_ms": 5226.61,
+      "exec_latency_avg_ms": 119.63,
+      "exec_latency_p95_ms": 309.4,
+      "worker_utilization_pct": 99.47,
+      "worker_distribution": {
+        "bench-w-1": 37,
+        "bench-w-2": 34,
+        "bench-w-3": 29
+      }
+    },
+    {
+      "jobs": 500,
+      "workers": 1,
+      "completed": 500,
+      "wall_seconds": 52.427,
+      "throughput_jobs_per_sec": 9.54,
+      "scheduling_delay_avg_ms": 27786.7,
+      "scheduling_delay_p95_ms": 51291.9,
+      "exec_latency_avg_ms": 82.73,
+      "exec_latency_p95_ms": 180.51,
+      "worker_utilization_pct": 99.89,
+      "worker_distribution": {
+        "bench-w-1": 500
+      }
+    },
+    {
+      "jobs": 500,
+      "workers": 2,
+      "completed": 500,
+      "wall_seconds": 35.959,
+      "throughput_jobs_per_sec": 13.9,
+      "scheduling_delay_avg_ms": 17341.47,
+      "scheduling_delay_p95_ms": 34409.86,
+      "exec_latency_avg_ms": 113.98,
+      "exec_latency_p95_ms": 199.96,
+      "worker_utilization_pct": 99.87,
+      "worker_distribution": {
+        "bench-w-1": 249,
+        "bench-w-2": 251
+      }
+    },
+    {
+      "jobs": 500,
+      "workers": 3,
+      "completed": 500,
+      "wall_seconds": 29.673,
+      "throughput_jobs_per_sec": 16.85,
+      "scheduling_delay_avg_ms": 17231.32,
+      "scheduling_delay_p95_ms": 28760.97,
+      "exec_latency_avg_ms": 138.43,
+      "exec_latency_p95_ms": 341.65,
+      "worker_utilization_pct": 99.87,
+      "worker_distribution": {
+        "bench-w-1": 168,
+        "bench-w-2": 167,
+        "bench-w-3": 165
+      }
+    },
+    {
+      "jobs": 1000,
+      "workers": 1,
+      "completed": 1000,
+      "wall_seconds": 53.313,
+      "throughput_jobs_per_sec": 18.76,
+      "scheduling_delay_avg_ms": 28104.03,
+      "scheduling_delay_p95_ms": 51088.28,
+      "exec_latency_avg_ms": 43.82,
+      "exec_latency_p95_ms": 61.34,
+      "worker_utilization_pct": 99.93,
+      "worker_distribution": {
+        "bench-w-1": 1000
+      }
+    },
+    {
+      "jobs": 1000,
+      "workers": 2,
+      "completed": 1000,
+      "wall_seconds": 41.498,
+      "throughput_jobs_per_sec": 24.1,
+      "scheduling_delay_avg_ms": 22258.04,
+      "scheduling_delay_p95_ms": 40087.14,
+      "exec_latency_avg_ms": 68.75,
+      "exec_latency_p95_ms": 133.65,
+      "worker_utilization_pct": 99.93,
+      "worker_distribution": {
+        "bench-w-1": 497,
+        "bench-w-2": 503
+      }
+    },
+    {
+      "jobs": 1000,
+      "workers": 3,
+      "completed": 1000,
+      "wall_seconds": 34.287,
+      "throughput_jobs_per_sec": 29.17,
+      "scheduling_delay_avg_ms": 17694.88,
+      "scheduling_delay_p95_ms": 32866.38,
+      "exec_latency_avg_ms": 84.62,
+      "exec_latency_p95_ms": 180.57,
+      "worker_utilization_pct": 99.91,
+      "worker_distribution": {
+        "bench-w-1": 301,
+        "bench-w-2": 348,
+        "bench-w-3": 351
+      }
+    }
+  ],
+  "failure_recovery": {
+    "dead_workers_marked": 1,
+    "orphaned_runs_recovered": 1,
+    "final_status": "completed",
+    "recovery_and_reexec_ms": 99.06
+  }
+}

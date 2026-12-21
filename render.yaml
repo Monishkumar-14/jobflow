@@ -1,0 +1,43 @@
+# Render Free-Tier Blueprint (Control-Plane API ONLY)
+# NOTE: Render does NOT offer free-tier background workers or always-on schedulers.
+# Free web services sleep after 15 minutes of inactivity (~1 min cold start).
+# For the complete distributed system (scheduler + 3 Celery workers + Redis +
+# PostgreSQL + Prometheus + Grafana), run `docker compose --profile monitoring up`.
+
+services:
+  - type: web
+    name: jobflow-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health/live
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: APP_VERSION
+        value: 1.0.0
+      - key: DEBUG
+        value: "false"
+      - key: LOG_FORMAT
+        value: json
+      - key: RUN_MIGRATIONS
+        value: "true"
+      - key: DB_POOL_SIZE
+        value: "3"
+      - key: DB_MAX_OVERFLOW
+        value: "2"
+      - key: READINESS_CHECK_REDIS
+        value: "false"
+      - key: METRICS_ENABLED
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: METRICS_BEARER_TOKEN
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
